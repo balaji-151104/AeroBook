@@ -1,0 +1,2333 @@
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    min-height: 75px;
+    padding: 0 7%;
+    background: linear-gradient(135deg, #172554, #2563EB);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* LOGO */
+.logo {
+    color: #ffffff;
+    font-size: 29px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.logo:hover {
+    color: #93C5FD;
+    transform: scale(1.04);
+}
+
+/* NAVIGATION LINKS */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    position: relative;
+    padding: 10px 0;
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: 2px;
+    background: #93C5FD;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #93C5FD;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 400px) {
+    .nav-links {
+        gap: 12px;
+    }
+}
+
+
+/* ==============================
+   GLOBAL HOME PAGE STYLING
+================================ */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #F8FAFC;
+    color: #1E293B;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 86%;
+    max-width: 1250px;
+    margin: 45px auto;
+}
+
+/* ==============================
+   HERO / SEARCH PANEL
+================================ */
+
+.panel {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(23, 37, 84, 0.08);
+    margin-bottom: 30px;
+}
+
+.container > .panel:first-child {
+    background: linear-gradient(135deg, #172554, #2563EB);
+    color: white;
+    padding: 55px 45px;
+    border-radius: 22px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* HERO HEADING */
+
+.container > .panel:first-child h1 {
+    font-size: 42px;
+    font-weight: 800;
+    margin: 0 0 12px;
+    letter-spacing: 0.5px;
+}
+
+.container > .panel:first-child > p {
+    color: #DBEAFE;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+/* SEARCH HEADING */
+
+.container > .panel:first-child h2 {
+    color: #ffffff;
+    font-size: 24px;
+    margin-bottom: 22px;
+}
+
+/* ==============================
+   SEARCH FORM
+================================ */
+
+.search-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr auto;
+    align-items: end;
+    gap: 18px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.search-form > div {
+    display: flex;
+    flex-direction: column;
+}
+
+.search-form label {
+    color: #172554;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.search-form input {
+    width: 100%;
+    height: 48px;
+    padding: 0 13px;
+    border: 1px solid #E2E8F0;
+    border-radius: 9px;
+    outline: none;
+    background: #F8FAFC;
+    color: #1E293B;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+.search-form input:focus {
+    border-color: #2563EB;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+/* SEARCH BUTTON */
+
+.search-form button {
+    height: 48px;
+    padding: 0 30px;
+    background: #2563EB;
+    color: #ffffff;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.search-form button:hover {
+    background: #1D4ED8;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.18);
+}
+
+/* ==============================
+   AVAILABLE FLIGHTS HEADING
+================================ */
+
+.container > h2 {
+    font-size: 27px;
+    font-weight: 800;
+    color: #172554;
+    margin: 45px 0 22px;
+}
+
+/* ==============================
+   FLIGHT RESULT CARD
+================================ */
+
+.flight-card {
+    position: relative;
+    border: 1px solid #E2E8F0;
+    border-left: 5px solid #2563EB;
+    padding: 25px 30px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.flight-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(23, 37, 84, 0.12);
+    border-left-color: #7C3AED;
+}
+
+/* AIRLINE NAME */
+
+.flight-card h3 {
+    color: #2563EB;
+    font-size: 21px;
+    font-weight: 800;
+    margin: 0 0 22px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+/* FLIGHT DETAILS */
+
+.flight-card p {
+    display: inline-block;
+    width: 30%;
+    min-width: 180px;
+    color: #475569;
+    font-size: 15px;
+    margin: 10px 10px 10px 0;
+}
+
+.flight-card p b {
+    color: #172554;
+    font-weight: 700;
+}
+
+/* BOOK NOW BUTTON */
+
+.flight-card a {
+    display: inline-block;
+    margin-top: 18px;
+    text-decoration: none;
+}
+
+.flight-card button {
+    background: #2563EB;
+    color: #ffffff;
+    border: none;
+    border-radius: 9px;
+    padding: 13px 30px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.flight-card button:hover {
+    background: #1D4ED8;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 175, 160, 0.2);
+}
+
+/* ==============================
+   EMPTY FLIGHT MESSAGE
+================================ */
+
+.container > .panel p {
+    line-height: 1.7;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 900px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .search-form {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .container > .panel:first-child h1 {
+        font-size: 34px;
+    }
+
+    .flight-card p {
+        width: 45%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .container > .panel:first-child {
+        padding: 35px 20px;
+    }
+
+    .container > .panel:first-child h1 {
+        font-size: 29px;
+    }
+
+    .container > .panel:first-child > p {
+        font-size: 14px;
+    }
+
+    .panel {
+        padding: 22px 17px;
+    }
+
+    .search-form {
+        grid-template-columns: 1fr;
+        padding: 18px;
+    }
+
+    .search-form button {
+        width: 100%;
+    }
+
+    .container > h2 {
+        font-size: 23px;
+    }
+
+    .flight-card p {
+        display: block;
+        width: 100%;
+        margin: 12px 0;
+    }
+
+    .flight-card h3 {
+        font-size: 18px;
+    }
+
+    .flight-card button {
+        width: 100%;
+    }
+
+    .flight-card a {
+        display: block;
+    }
+}
+
+
+/* ==============================
+   LOGIN PAGE
+================================ */
+
+.login-container {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* LOGIN CARD */
+
+.login-container .panel {
+    width: 100%;
+    max-width: 440px;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 12px 40px rgba(23, 37, 84, 0.12);
+    border: 1px solid #E2E8F0;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+.login-container .panel:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 45px rgba(23, 37, 84, 0.16);
+}
+
+/* HEADING */
+
+.login-container h2 {
+    text-align: center;
+    color: #172554;
+    font-size: 28px;
+    font-weight: 800;
+    margin: 0 0 12px;
+}
+
+.login-container .panel > form {
+    margin-top: 30px;
+}
+
+/* LABELS */
+
+.login-container label {
+    display: block;
+    color: #1E293B;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+/* INPUT FIELDS */
+
+.login-container input {
+    width: 100%;
+    height: 48px;
+    padding: 0 14px;
+    border: 1px solid #E2E8F0;
+    border-radius: 9px;
+    background: #F8FAFC;
+    color: #1E293B;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.login-container input:focus {
+    border-color: #2563EB;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+/* LOGIN BUTTON */
+
+.login-container button {
+    width: 100%;
+    height: 50px;
+    margin-top: 8px;
+    background: linear-gradient(135deg, #2563EB, #172554);
+    color: #ffffff;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.login-container button:hover {
+    background: linear-gradient(135deg, #1D4ED8, #2563EB);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(20, 87, 70, 0.22);
+}
+
+/* REGISTER LINK */
+
+.login-container .panel > p {
+    text-align: center;
+    color: #64748B;
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+.login-container a {
+    color: #2563EB;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.login-container a:hover {
+    color: #1D4ED8;
+    text-decoration: underline;
+}
+
+/* ERROR MESSAGE */
+
+.login-container .error {
+    background: #FFF1F0;
+    color: #C62828;
+    border: 1px solid #FFD5D2;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 14px;
+    text-align: center;
+    margin: 18px 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .login-container {
+        padding: 25px 15px;
+        min-height: 70vh;
+    }
+
+    .login-container .panel {
+        padding: 28px 22px;
+    }
+
+    .login-container h2 {
+        font-size: 24px;
+    }
+}
+
+
+/* ==============================
+   PROFILE PAGE
+================================ */
+
+.profile-container {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 15px;
+}
+
+/* PROFILE CARD */
+
+.profile-card {
+    width: 100%;
+    max-width: 550px;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 12px 40px rgba(23, 37, 84, 0.10);
+    border: 1px solid #E2E8F0;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 45px rgba(23, 37, 84, 0.15);
+}
+
+/* PROFILE HEADER */
+
+.profile-header {
+    text-align: center;
+    padding-bottom: 28px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.profile-avatar {
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #2563EB, #1D4ED8);
+    color: #ffffff;
+    font-size: 35px;
+    font-weight: 800;
+    box-shadow: 0 6px 18px rgba(20, 87, 70, 0.22);
+}
+
+.profile-header h2 {
+    color: #172554;
+    font-size: 27px;
+    font-weight: 800;
+    margin: 0 0 8px;
+}
+
+.profile-header p {
+    color: #8493A2;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* PROFILE DETAILS */
+
+.profile-details {
+    margin-top: 25px;
+}
+
+.profile-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 15px;
+    margin-bottom: 12px;
+    background: #F5F8FA;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.profile-item:hover {
+    background: #EAF4F1;
+    transform: translateX(4px);
+}
+
+.profile-item span {
+    color: #64748B;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.profile-item strong {
+    color: #172554;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+/* PROFILE ACTIONS */
+
+.profile-actions {
+    margin-top: 30px;
+}
+
+.logout-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    text-align: center;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #2563EB, #172554);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.logout-btn:hover {
+    background: linear-gradient(135deg, #1D4ED8, #2563EB);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(20, 87, 70, 0.20);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .profile-container {
+        padding: 25px 12px;
+    }
+
+    .profile-card {
+        padding: 25px 18px;
+    }
+
+    .profile-header h2 {
+        font-size: 23px;
+    }
+
+    .profile-item {
+        padding: 15px 12px;
+    }
+
+    .profile-item span {
+        font-size: 13px;
+    }
+
+    .profile-item strong {
+        font-size: 13px;
+    }
+}
+
+
+/* ==============================
+   REGISTRATION PAGE
+================================ */
+
+.register-container {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 45px 15px;
+}
+
+/* REGISTER CARD */
+
+.register-card {
+    width: 100%;
+    max-width: 650px;
+    padding: 40px 45px;
+    background: #ffffff;
+    border-radius: 20px;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 12px 40px rgba(23, 37, 84, 0.10);
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+.register-card:hover {
+    box-shadow: 0 18px 45px rgba(23, 37, 84, 0.15);
+}
+
+/* HEADER */
+
+.register-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.register-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 18px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #2563EB, #1D4ED8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 18px rgba(20, 87, 70, 0.20);
+}
+
+.register-icon span {
+    font-size: 30px;
+    color: #ffffff;
+}
+
+.register-header h2 {
+    color: #172554;
+    font-size: 29px;
+    font-weight: 800;
+    margin: 0 0 10px;
+}
+
+.register-header p {
+    color: #8493A2;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* FORM GRID */
+
+.register-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+/* LABELS */
+
+.form-group label {
+    color: #1E293B;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+/* INPUTS */
+
+.form-group input {
+    width: 100%;
+    height: 49px;
+    padding: 0 14px;
+    border: 1px solid #E2E8F0;
+    border-radius: 9px;
+    background: #F8FAFC;
+    color: #1E293B;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+.form-group input::placeholder {
+    color: #A0ACB8;
+}
+
+.form-group input:focus {
+    border-color: #2563EB;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+/* REGISTER BUTTON */
+
+.register-btn {
+    width: 100%;
+    height: 51px;
+    margin-top: 28px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #2563EB, #172554);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.register-btn:hover {
+    background: linear-gradient(135deg, #1D4ED8, #2563EB);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(20, 87, 70, 0.22);
+}
+
+/* ERROR MESSAGE */
+
+.register-card .error {
+    background: #FFF1F0;
+    color: #C62828;
+    border: 1px solid #FFD5D2;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+/* FOOTER */
+
+.register-footer {
+    text-align: center;
+    margin-top: 25px;
+    border-top: 1px solid #E2E8F0;
+    padding-top: 15px;
+}
+
+.register-footer p {
+    color: #64748B;
+    font-size: 14px;
+}
+
+.register-footer a {
+    color: #2563EB;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.register-footer a:hover {
+    color: #1D4ED8;
+    text-decoration: underline;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .register-container {
+        padding: 25px 12px;
+    }
+
+    .register-card {
+        padding: 28px 20px;
+    }
+
+    .register-form {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .register-header h2 {
+        font-size: 24px;
+    }
+}
+
+
+/* ==============================
+   FLIGHT BOOKING PAGE
+================================ */
+
+.booking-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 45px auto;
+    padding: 15px 0;
+    box-sizing: border-box;
+}
+
+/* MAIN BOOKING CARD */
+
+.booking-card {
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(23, 37, 84, 0.10);
+    border: 1px solid #E2E8F0;
+}
+
+/* ==============================
+   BOOKING HEADER
+================================ */
+
+.booking-header {
+    background: linear-gradient(135deg, #172554, #2563EB);
+    padding: 35px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.booking-header h2 {
+    font-size: 29px;
+    font-weight: 800;
+    margin: 0 0 10px;
+}
+
+.booking-header p {
+    color: #DBEAFE;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* ==============================
+   FLIGHT SUMMARY
+================================ */
+
+.flight-summary {
+    padding: 30px 40px;
+    background: #F5F8FA;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.summary-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.summary-title h3 {
+    color: #172554;
+    font-size: 20px;
+    margin: 0;
+}
+
+.flight-badge {
+    background: #DDF4EC;
+    color: #2563EB;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.airline-name {
+    color: #2563EB;
+    font-size: 24px;
+    font-weight: 800;
+    margin: 0 0 5px;
+}
+
+.flight-number {
+    color: #8493A2;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* ==============================
+   ROUTE DETAILS
+================================ */
+
+.route-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 25px;
+    margin-top: 25px;
+    border: 1px solid #E2E8F0;
+}
+
+.route-item {
+    flex: 1;
+    min-width: 0;
+}
+
+.route-item span {
+    color: #8493A2;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.route-item h3 {
+    color: #172554;
+    font-size: 23px;
+    font-weight: 800;
+    margin: 10px 0;
+    overflow-wrap: anywhere;
+}
+
+.route-item p {
+    color: #8493A2;
+    font-size: 13px;
+    margin: 0;
+}
+
+.route-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #E3F3EF;
+    color: #2563EB;
+    border-radius: 50%;
+    font-size: 22px;
+}
+
+/* ==============================
+   EXTRA FLIGHT INFORMATION
+================================ */
+
+.flight-extra {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 22px;
+}
+
+.flight-extra div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.flight-extra span {
+    color: #8493A2;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.flight-extra strong {
+    color: #172554;
+    font-size: 16px;
+}
+
+.flight-extra .flight-price {
+    color: #2563EB;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+/* ==============================
+   PASSENGER FORM
+================================ */
+
+.passenger-section {
+    padding: 35px 40px 40px;
+}
+
+.passenger-section h3 {
+    color: #172554;
+    font-size: 22px;
+    font-weight: 800;
+    margin: 0 0 8px;
+}
+
+.passenger-section > p {
+    color: #8493A2;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+/* FORM GROUP */
+
+.booking-form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+.booking-form-group label {
+    color: #1E293B;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* INPUT AND SELECT */
+
+.booking-form-group input,
+.booking-form-group select {
+    width: 100%;
+    height: 50px;
+    padding: 0 15px;
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 9px;
+    color: #1E293B;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+.booking-form-group input:focus,
+.booking-form-group select:focus {
+    border-color: #2563EB;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+.booking-form-group input::placeholder {
+    color: #A0ACB8;
+}
+
+/* ==============================
+   CONFIRM BOOKING BUTTON
+================================ */
+
+.confirm-booking-btn {
+    width: 100%;
+    height: 53px;
+    margin-top: 8px;
+    background: linear-gradient(135deg, #2563EB, #172554);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.confirm-booking-btn:hover {
+    background: linear-gradient(135deg, #1D4ED8, #2563EB);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(20, 87, 70, 0.22);
+}
+
+/* ERROR MESSAGE */
+
+.booking-card .error {
+    color: #C62828;
+    background: #FFF1F0;
+    border: 1px solid #FFD5D2;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+
+    .booking-container {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .booking-header {
+        padding: 28px 18px;
+    }
+
+    .booking-header h2 {
+        font-size: 24px;
+    }
+
+    .flight-summary {
+        padding: 25px 20px;
+    }
+
+    .passenger-section {
+        padding: 28px 20px;
+    }
+
+    .route-details {
+        padding: 18px 12px;
+    }
+
+    .route-item h3 {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .summary-title {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .route-details {
+        gap: 8px;
+    }
+
+    .route-item h3 {
+        font-size: 15px;
+    }
+
+    .route-icon {
+        width: 35px;
+        height: 35px;
+        min-width: 35px;
+        font-size: 18px;
+    }
+
+    .flight-extra {
+        grid-template-columns: 1fr;
+    }
+
+    .airline-name {
+        font-size: 20px;
+    }
+
+    .passenger-section h3 {
+        font-size: 19px;
+    }
+}
+
+
+/* ==============================
+   BOOKING CONFIRMATION PAGE
+================================ */
+
+.confirmation-container {
+    width: 90%;
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 10px 0;
+}
+
+/* MAIN CARD */
+
+.confirmation-card {
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 12px 40px rgba(23, 37, 84, 0.10);
+}
+
+/* ==============================
+   SUCCESS HEADER
+================================ */
+
+.success-header {
+    background: linear-gradient(135deg, #2563EB, #172554);
+    padding: 38px 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.success-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 17px;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #2563EB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    font-weight: 800;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+}
+
+.success-header h2 {
+    font-size: 29px;
+    font-weight: 800;
+    margin: 0 0 10px;
+}
+
+.success-header p {
+    color: #DBEAFE;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* ==============================
+   BOOKING ID
+================================ */
+
+.booking-id-section {
+    text-align: center;
+    padding: 23px;
+    background: #EAF4F1;
+    border-bottom: 1px dashed #A9C9BE;
+}
+
+.booking-id-section span {
+    color: #64748B;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.booking-id-section h3 {
+    color: #2563EB;
+    font-size: 26px;
+    font-weight: 800;
+    margin: 8px 0 0;
+}
+
+/* ==============================
+   TICKET DETAILS
+================================ */
+
+.ticket-details {
+    padding: 35px 40px;
+}
+
+.ticket-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.ticket-heading h3 {
+    color: #2563EB;
+    font-size: 23px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.ticket-heading span {
+    background: #EAF4F1;
+    color: #2563EB;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.flight-number {
+    color: #8493A2;
+    font-size: 14px;
+    margin-top: 9px;
+}
+
+/* ==============================
+   FLIGHT ROUTE
+================================ */
+
+.confirmation-route {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 25px;
+    margin-top: 25px;
+    background: #F5F8FA;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+}
+
+.confirmation-city {
+    flex: 1;
+    min-width: 0;
+}
+
+.confirmation-city span {
+    color: #8493A2;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.confirmation-city h2 {
+    color: #172554;
+    font-size: 24px;
+    font-weight: 800;
+    margin: 10px 0;
+    overflow-wrap: anywhere;
+}
+
+.confirmation-city p {
+    color: #8493A2;
+    font-size: 13px;
+    margin: 0;
+}
+
+.confirmation-plane {
+    position: relative;
+    color: #2563EB;
+    font-size: 25px;
+    padding: 0 15px;
+    text-align: center;
+}
+
+.plane-line {
+    height: 2px;
+    width: 65px;
+    margin: 10px auto 0;
+    background: #1D4ED8;
+}
+
+/* ==============================
+   DETAILS DIVIDER
+================================ */
+
+.ticket-divider {
+    border-top: 1px dashed #CBD5E1;
+    margin: 32px 0;
+}
+
+.details-heading {
+    color: #172554;
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+/* ==============================
+   PASSENGER INFORMATION
+================================ */
+
+.confirmation-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.confirmation-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 17px;
+    background: #F5F8FA;
+    border-radius: 10px;
+    border: 1px solid #E2E8F0;
+    transition: 0.3s ease;
+}
+
+.confirmation-item:hover {
+    background: #EAF4F1;
+    transform: translateY(-2px);
+}
+
+.confirmation-item span {
+    color: #8493A2;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.confirmation-item strong {
+    color: #172554;
+    font-size: 15px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.confirmation-item .ticket-price {
+    color: #2563EB;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+/* ==============================
+   CONFIRMATION FOOTER
+================================ */
+
+.confirmation-footer {
+    background: #F5F8FA;
+    padding: 27px 35px;
+    text-align: center;
+    border-top: 1px solid #E2E8F0;
+}
+
+.confirmation-footer p {
+    color: #64748B;
+    font-size: 14px;
+    margin: 0 0 20px;
+}
+
+.view-bookings-btn {
+    display: inline-block;
+    padding: 14px 35px;
+    background: linear-gradient(135deg, #2563EB, #172554);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.view-bookings-btn:hover {
+    background: linear-gradient(135deg, #1D4ED8, #2563EB);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(20, 87, 70, 0.20);
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 600px) {
+
+    .confirmation-container {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .success-header {
+        padding: 30px 15px;
+    }
+
+    .success-header h2 {
+        font-size: 24px;
+    }
+
+    .ticket-details {
+        padding: 25px 18px;
+    }
+
+    .confirmation-route {
+        padding: 20px 12px;
+        gap: 8px;
+    }
+
+    .confirmation-city h2 {
+        font-size: 17px;
+    }
+
+    .confirmation-plane {
+        font-size: 20px;
+        padding: 0 5px;
+    }
+
+    .plane-line {
+        width: 35px;
+    }
+
+    .confirmation-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .ticket-heading h3 {
+        font-size: 19px;
+    }
+
+    .confirmation-footer {
+        padding: 25px 15px;
+    }
+
+    .view-bookings-btn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+
+/* ==============================
+   MY BOOKINGS PAGE
+================================ */
+
+.mybookings-container {
+    width: 90%;
+    max-width: 1100px;
+    min-height: 70vh;
+    margin: 45px auto;
+}
+
+/* PAGE HEADER */
+
+.bookings-header {
+    margin-bottom: 30px;
+}
+
+.bookings-header h2 {
+    color: #172554;
+    font-size: 32px;
+    font-weight: 800;
+    margin: 0 0 10px;
+}
+
+.bookings-header p {
+    color: #8493A2;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* BOOKINGS LIST */
+
+.bookings-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* ==============================
+   FLIGHT BOOKING CARD
+================================ */
+
+.mybookings-container .flight-card {
+    background: #ffffff;
+    border: 1px solid #E2E8F0;
+    border-left: 5px solid #2563EB;
+    border-radius: 15px;
+    padding: 28px;
+    margin: 0;
+    box-shadow: 0 8px 25px rgba(23, 37, 84, 0.07);
+    transition: all 0.3s ease;
+}
+
+.mybookings-container .flight-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 32px rgba(23, 37, 84, 0.12);
+}
+
+/* CARD HEADER */
+
+.booking-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.booking-card-header h3 {
+    color: #2563EB;
+    font-size: 21px;
+    font-weight: 800;
+    margin: 0 0 7px;
+}
+
+.booking-card-header p {
+    color: #8493A2;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* BOOKING STATUS */
+
+.booking-status {
+    background: #E0F4EA;
+    color: #16804A;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* ==============================
+   FLIGHT ROUTE
+================================ */
+
+.booking-route {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 25px 20px;
+    margin-top: 15px;
+    background: #F5F8FA;
+    border-radius: 12px;
+}
+
+.booking-city {
+    flex: 1;
+    min-width: 0;
+}
+
+.booking-city span {
+    color: #8493A2;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.booking-city h2 {
+    color: #172554;
+    font-size: 23px;
+    font-weight: 800;
+    margin: 10px 0 0;
+    overflow-wrap: anywhere;
+}
+
+.booking-plane {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #E0F4EA;
+    color: #2563EB;
+    border-radius: 50%;
+    font-size: 22px;
+}
+
+/* ==============================
+   BOOKING INFORMATION
+================================ */
+
+.booking-information {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.booking-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 15px;
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.booking-info-item:hover {
+    background: #EAF4F1;
+}
+
+.booking-info-item span {
+    color: #8493A2;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.booking-info-item strong {
+    color: #172554;
+    font-size: 14px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+/* ==============================
+   CANCEL BOOKING
+================================ */
+
+.booking-card-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px dashed #E2E8F0;
+}
+
+.booking-card-footer form {
+    margin: 0;
+}
+
+.cancel-booking-btn {
+    padding: 12px 25px;
+    background: #FFF1F0;
+    color: #D32F2F;
+    border: 1px solid #FFD5D2;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.cancel-booking-btn:hover {
+    background: #D32F2F;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(211, 47, 47, 0.18);
+}
+
+/* ==============================
+   EMPTY BOOKINGS
+================================ */
+
+.empty-bookings {
+    background: #ffffff;
+    text-align: center;
+    padding: 60px 25px;
+    border-radius: 18px;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 8px 25px rgba(23, 37, 84, 0.06);
+}
+
+.empty-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #EAF4F1;
+    color: #2563EB;
+    border-radius: 50%;
+    font-size: 32px;
+}
+
+.empty-bookings h3 {
+    color: #172554;
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.empty-bookings p {
+    color: #8493A2;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* EXPLORE BUTTON */
+
+.explore-btn {
+    display: inline-block;
+    padding: 13px 28px;
+    background: linear-gradient(135deg, #2563EB, #172554);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.explore-btn:hover {
+    background: linear-gradient(135deg, #1D4ED8, #2563EB);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(20, 87, 70, 0.2);
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+
+    .mybookings-container {
+        width: 94%;
+        margin: 30px auto;
+    }
+
+    .bookings-header h2 {
+        font-size: 27px;
+    }
+
+    .mybookings-container .flight-card {
+        padding: 22px 18px;
+    }
+
+    .booking-information {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .booking-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .booking-route {
+        padding: 20px 12px;
+        gap: 10px;
+    }
+
+    .booking-city h2 {
+        font-size: 16px;
+    }
+
+    .booking-plane {
+        width: 35px;
+        height: 35px;
+        min-width: 35px;
+        font-size: 18px;
+    }
+
+    .booking-information {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .booking-card-footer {
+        justify-content: stretch;
+    }
+
+    .booking-card-footer form {
+        width: 100%;
+    }
+
+    .cancel-booking-btn {
+        width: 100%;
+    }
+}
+
+
+/* ==================================================
+   SIMPLE, CLEAN SKYLINE THEME — GLOBAL FINISHING RULES
+   Light surfaces, navy text, blue actions, clear links
+================================================== */
+
+body {
+    background: #F8FAFC;
+    color: #1E293B;
+}
+
+/* Use clean white panels instead of large saturated gradients.
+   This also keeps login/register forms easy to read. */
+.panel,
+.container > .panel:first-child {
+    background: #FFFFFF;
+    color: #1E293B;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.container > .panel:first-child h1,
+.container > .panel:first-child h2,
+.container > .panel:first-child h3,
+.container > .panel:first-child p,
+.container > .panel:first-child label {
+    color: #172554;
+}
+
+/* Clear, consistent links on light pages */
+a:link {
+    color: #2563EB;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+a:visited {
+    color: #5B4BB7;
+}
+
+a:hover {
+    color: #1D4ED8;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #172554;
+}
+
+/* Navbar links stay white and never show underlines */
+.navbar a,
+.navbar a:link,
+.navbar a:visited,
+.navbar a:hover,
+.navbar a:active,
+.nav-links a,
+.nav-links a:link,
+.nav-links a:visited,
+.nav-links a:hover,
+.nav-links a:active {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.navbar a:hover,
+.nav-links a:hover {
+    color: #BFDBFE;
+}
+
+/* Make form labels and headings readable on white panels */
+.panel h1,
+.panel h2,
+.panel h3,
+.panel label,
+.flight-card h3 {
+    color: #172554;
+}
+
+.panel p,
+.flight-card p {
+    color: #475569;
+}
+
+/* Form controls */
+.panel input,
+.panel select,
+.panel textarea {
+    background: #FFFFFF;
+    color: #1E293B;
+    border: 1px solid #CBD5E1;
+}
+
+.panel input:focus,
+.panel select:focus,
+.panel textarea:focus {
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    outline: none;
+}
+
+/* Buttons */
+button,
+.panel button,
+.flight-card button {
+    background: #2563EB;
+    color: #FFFFFF;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+button:hover,
+.panel button:hover,
+.flight-card button:hover {
+    background: #1D4ED8;
+    transform: translateY(-1px);
+}
+
+/* Keep logo styling distinct from ordinary links */
+.navbar .logo,
+.navbar .logo:link,
+.navbar .logo:visited,
+.navbar .logo:hover {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+/* ==================================================
+   LARGER LOGIN / LOGOUT / FORM ACTIONS
+================================================== */
+
+/* Login, Register, Confirm Booking and other form buttons */
+.panel form button,
+.panel button,
+.flight-card button,
+.search-form button,
+button[type="submit"] {
+    min-height: 44px;
+    padding: 11px 26px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.2;
+    border-radius: 9px;
+}
+
+/* Make navbar actions (Login, Logout, Register, etc.) easier to click */
+.navbar .nav-links a,
+.nav-links a {
+    display: inline-block;
+    padding: 10px 16px;
+    margin: 0 3px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.3;
+    border-radius: 8px;
+    text-decoration: none !important;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar .nav-links a:hover,
+.nav-links a:hover {
+    color: #FFFFFF;
+    background: rgba(255, 255, 255, 0.14);
+    text-decoration: none !important;
+}
+
+/* Keep the SkyLine logo's original sizing and spacing */
+.navbar .logo {
+    padding: 0;
+    margin: 0;
+}
+
+/* Small-screen friendly action buttons */
+@media (max-width: 600px) {
+    .navbar .nav-links a,
+    .nav-links a {
+        padding: 9px 12px;
+        font-size: 15px;
+    }
+
+    .panel form button,
+    .panel button,
+    .flight-card button,
+    .search-form button,
+    button[type="submit"] {
+        min-height: 44px;
+        padding: 11px 22px;
+        font-size: 16px;
+    }
+}
+
+
+/* LOGIN AND REGISTER - Existing HTML */
+.container:has(input[name="uname"]) .panel {
+    max-width: 480px;
+    margin: 45px auto;
+    padding: 35px;
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(23, 37, 84, 0.07);
+}
+
+.container:has(input[name="uname"]) .panel h2 {
+    color: #172554;
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.container:has(input[name="uname"]) .panel label {
+    display: inline-block;
+    min-width: 115px;
+    color: #334155;
+    font-weight: 600;
+}
+
+.container:has(input[name="uname"]) .panel input {
+    box-sizing: border-box;
+    max-width: 100%;
+    min-height: 43px;
+    padding: 10px 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+}
+
+.container:has(input[name="uname"]) .panel button {
+    width: 100%;
+    min-height: 46px;
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* PROFILE - Existing HTML */
+.container:has(> .panel:not(:has(form)):has(p b)) .panel {
+    max-width: 650px;
+    margin: 45px auto;
+    padding: 35px;
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(23, 37, 84, 0.07);
+}
+
+.container:has(> .panel:not(:has(form)):has(p b)) .panel h2 {
+    color: #172554;
+    margin-bottom: 25px;
+}
+
+.container:has(> .panel:not(:has(form)):has(p b)) .panel p {
+    padding: 12px 15px;
+    margin: 10px 0;
+    background: #F8FAFC;
+    border-radius: 7px;
+}
+
+.container:has(> .panel:not(:has(form)):has(p b)) .panel a {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 11px 25px;
+    color: #FFFFFF;
+    background: #2563EB;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+/* Mobile adjustment */
+@media (max-width: 600px) {
+    .container:has(input[name="uname"]) .panel,
+    .container:has(> .panel:not(:has(form)):has(p b)) .panel {
+        margin: 25px auto;
+        padding: 22px;
+    }
+}
+
+
+/* SKYLINE - FINAL COMPACT PROFILE DASHBOARD */
+
+.container .panel:has(> h2):has(> p b):not(:has(form)) {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 12px !important;
+
+    width: 100% !important;
+    max-width: 560px !important;
+    box-sizing: border-box !important;
+    margin: 35px auto !important;
+    padding: 0 20px 20px !important;
+
+    background: #F8FAFC !important;
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.06) !important;
+}
+
+/* Profile heading */
+.container .panel:has(> h2):has(> p b):not(:has(form)) > h2 {
+    grid-column: 1 / -1 !important;
+    display: block !important;
+    box-sizing: border-box !important;
+    width: calc(100% + 40px) !important;
+
+    margin: 0 0 8px -20px !important;
+    padding: 20px 24px !important;
+
+    color: #FFFFFF !important;
+    background: #172554 !important;
+    font-size: 23px !important;
+    line-height: 1.4 !important;
+    text-align: left !important;
+
+    border-radius: 11px 11px 0 0 !important;
+}
+
+/* Profile information */
+.container .panel:has(> h2):has(> p b):not(:has(form)) > p {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    gap: 5px !important;
+
+    min-width: 0 !important;
+    min-height: 65px !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+    padding: 12px 14px !important;
+
+    background: #FFFFFF !important;
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 8px !important;
+
+    color: #172554 !important;
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+    overflow-wrap: anywhere !important;
+}
+
+/* Labels */
+.container .panel:has(> h2):has(> p b):not(:has(form)) > p b {
+    color: #64748B !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+}
+
+/* Email and username full width */
+.container .panel:has(> h2):has(> p b):not(:has(form)) > p:nth-of-type(3),
+.container .panel:has(> h2):has(> p b):not(:has(form)) > p:nth-of-type(4) {
+    grid-column: 1 / -1 !important;
+}
+
+/* Logout */
+.container .panel:has(> h2):has(> p b):not(:has(form)) > a {
+    grid-column: 1 / -1 !important;
+    justify-self: end !important;
+
+    margin: 5px 0 0 !important;
+    padding: 10px 24px !important;
+
+    color: #FFFFFF !important;
+    background: #2563EB !important;
+    border-radius: 7px !important;
+    text-decoration: none !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+}
+
+.container .panel:has(> h2):has(> p b):not(:has(form)) > a:hover {
+    background: #1D4ED8 !important;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .container .panel:has(> h2):has(> p b):not(:has(form)) {
+        grid-template-columns: 1fr !important;
+        margin: 20px auto !important;
+        padding: 0 15px 15px !important;
+    }
+
+    .container .panel:has(> h2):has(> p b):not(:has(form)) > h2 {
+        width: calc(100% + 30px) !important;
+        margin-left: -15px !important;
+    }
+
+    .container .panel:has(> h2):has(> p b):not(:has(form)) > p {
+        grid-column: 1 / -1 !important;
+    }
+}
